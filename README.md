@@ -1,64 +1,67 @@
- 🚗OLD WHEELS
+# 🚗 Old Wheels
 
-Projeto desenvolvido para a disciplina de Desenvolvimento Web da Univille.
+Site de um encontro de carros e motos antigos, feito com **Angular**.
+Tem página inicial, página do evento e galeria de veículos, com layout responsivo.
 
- O **Old Wheels** é uma plataforma web dedicada aos amantes de carros antigos. O sistema apresenta informações sobre eventos automotivos, uma galeria de veículos clássicos e uma interface moderna, responsiva e intuitiva para proporcionar uma boa experiência ao usuário.
+> Projeto em grupo da disciplina de **Desenvolvimento Web** da Univille (Prof.ª Sabrina B. Moreira).
+> É a segunda versão do [Old Wheels em HTML e CSS](https://github.com/zTheuz-dev/Old-wheels), agora com componentes e rotas.
 
----
+![Página inicial](docs/screenshots/home.jpg)
 
-## 🎯 Objetivo
+<p>
+  <img src="docs/screenshots/galeria.jpg" alt="Galeria" width="64%">
+  <img src="docs/screenshots/mobile.jpg" alt="Versão para celular" width="30%">
+</p>
 
- Desenvolver um site responsivo utilizando HTML, CSS e Angular, aplicando conceitos de desenvolvimento web, componentização, roteamento e boas práticas de organização de projetos.
+## Funcionalidades
 
-—
+- Página inicial com destaque da edição
+- Página do evento
+- Galeria de veículos clássicos
+- Navegação entre páginas sem recarregar (Angular Router)
+- Layout responsivo para celular e computador
 
-# 👥 Autores 
+## Tecnologias
 
-Este projeto foi desenvolvido por: 
+- Angular 21 e TypeScript
+- HTML5 e CSS3
+- Angular Router
+- GitHub Actions para publicar no GitHub Pages
 
- **Gabriel Wessler Costa** 
- **Matheus Fernando Galvão Aguiar** 
- **Maria Clara Agapito** 
- **João Vitor Ribeiro** 
- 
+## Como rodar
 
+Pré-requisito: Node.js 20 ou mais recente.
 
-—
-## ✨ Funcionalidades
+```bash
+npm install
+npm start
+```
 
-- Página inicial
-- Sobre o projeto
-- Galeria de veículos antigos
-- Eventos automotivos
-- Layout responsivo
-- Navegação entre páginas
-- Interface moderna e intuitiva
+Abra http://localhost:4200 no navegador.
 
----
+Para gerar a versão de produção:
 
-## 🛠️ Tecnologias utilizadas
+```bash
+npm run build
+```
 
-- HTML5
-- CSS3
-- TypeScript
-- Angular
-- Angular CLI
-- Node.js
-- Git
-- GitHub
+## Estrutura
 
----
+```
+src/app/
+├── app.routes.ts        # rotas: /, /evento e /galeria
+├── components/
+│   ├── header/          # cabeçalho com o menu
+│   └── footer/          # rodapé
+└── pages/
+    ├── home/
+    ├── events/
+    └── gallery/
+```
 
+## Equipe
 
-## 📚 Disciplina
-
-Desenvolvimento Web
-
-Universidade da Região de Joinville - Univille
-
-Prof. Sabrina B. Moreira
-
----
-
-
-
+- Gabriel Wessler Costa
+- Matheus Fernando Galvão Aguiar
+- Maria Clara Agapito
+- João Vitor Ribeiro
