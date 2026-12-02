@@ -23,6 +23,14 @@
     box-sizing: border-box;
 }
 
+/* Global para valer também no header e no footer.
+   No Angular, o CSS de cada página só vale dentro do próprio componente,
+   então a .container das páginas não alcançava o cabeçalho. */
+.container{
+    width: min(100% - 2rem, var(--container));
+    margin-inline: auto;
+}
+
 /* ANIMATIONS */
 @keyframes fadeUp{
     from{
